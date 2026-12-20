@@ -1,5 +1,5 @@
 PODS:
-  - AsyncStorage (3.2.1):
+  - AsyncStorage (3.1.1):
     - hermes-engine
     - RCTRequired
     - RCTTypeSafety
@@ -2493,7 +2493,7 @@ EXTERNAL SOURCES:
     :path: "../node_modules/react-native/ReactCommon/yoga"
 
 SPEC CHECKSUMS:
-  AsyncStorage: e1c855d8c757d9ea8aeb8f8159873be6e1cba8d3
+  AsyncStorage: b1af8208aba0429d02dd74d24f1d07f14df49d1c
   DocumentScanner: 8409e7cb95cfea9c445c36886c4adc9a927973aa
   FBLazyVector: e97c19a5a442429d1988f182a1940fb08df514da
   GoogleDataTransport: aae35b7ea0c09004c3797d53c8c41f66f219d6a7
