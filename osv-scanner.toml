@@ -1,0 +1,9 @@
+# cspell:words rimraf
+
+[[IgnoredVulns]]
+id = "GHSA-8474-xrp6-wh69"
+reason = "activesupport@7.2.3.2 via the Gemfile and cocoapods-core@1.17.0 has no compatible patch as of 2026-12-20: the advisory covers < 8.0.5.2 and >= 8.1.0.beta1, < 8.1.4.1, with fixes only in 8.0.5.2 and 8.1.4.1, and 7.2.4 is the last 7.2 release. cocoapods-core 1.17.0, the newest release, requires activesupport >= 5.0, < 8. High severity, DoS through safe_constantize. Reached only by the CocoaPods tooling at pod install time, not shipped app code. Approved on 2026-12-20. Re-evaluate when cocoapods-core accepts activesupport 8."
+
+[[IgnoredVulns]]
+id = "GHSA-c6wh-w8c3-cv3g"
+reason = "glob@7.2.3 via react-native -> @react-native/community-cli-plugin -> @react-native/dev-middleware@0.84.1 -> chromium-edge-launcher@0.2.0 -> rimraf@3.0.2 has no compatible patch as of 2026-12-20: the advisory covers <= 14.0.5 and the fix is glob 14.0.6, and 7.2.3 is the last 7.x release. chromium-edge-launcher 0.2.0 calls rimraf(dir, callback), the rimraf 3 callback API, so neither rimraf nor glob can move to a patched major. Medium severity: an absolute ignore pattern is bypassed when root or cwd contains braces; rimraf 3 passes no ignore patterns, and the path only deletes the Edge debugger's temporary profile during development. Approved on 2026-12-20. Re-evaluate when @react-native/dev-middleware moves to chromium-edge-launcher 2.x, which drops rimraf."
